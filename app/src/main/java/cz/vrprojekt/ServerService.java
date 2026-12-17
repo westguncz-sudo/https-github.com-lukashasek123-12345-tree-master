@@ -1,4 +1,4 @@
-package cz.vrprojekt.quest;
+package cz.vrprojekt;
 
 import android.app.Notification;
 import android.app.NotificationChannel;

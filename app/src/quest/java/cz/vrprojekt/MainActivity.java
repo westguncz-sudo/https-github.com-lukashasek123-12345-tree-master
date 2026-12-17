@@ -1,4 +1,4 @@
-package cz.vrprojekt.quest;
+package cz.vrprojekt;
 
 import android.app.Activity;
 import android.content.Intent;

@@ -1,28 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Potreba i pro socket na 127.0.0.1. Ven z zarizeni aplikace nekomunikuje. -->
+    <!-- Potreba i pro socket na 127.0.0.1. Ven ze zarizeni aplikace nekomunikuje. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
-    <!-- Scena jede ve VR, ale samotna appka je 2D panel; proto required=false. -->
-    <uses-feature android:name="android.hardware.vr.headtracking" android:required="false" />
-    <uses-feature android:name="oculus.software.handtracking" android:required="false" />
-    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
-
-    <!-- Aby sel na Androidu 11+ najit prohlizec Questu. -->
-    <queries>
-        <package android:name="com.oculus.browser" />
-        <intent>
-            <action android:name="android.intent.action.VIEW" />
-            <data android:scheme="http" />
-        </intent>
-    </queries>
-
     <application
         android:allowBackup="false"
+        android:hardwareAccelerated="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher"

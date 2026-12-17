@@ -1,4 +1,4 @@
-package cz.vrprojekt.quest;
+package cz.vrprojekt;
 
 import android.content.res.AssetFileDescriptor;
 import android.content.res.AssetManager;
