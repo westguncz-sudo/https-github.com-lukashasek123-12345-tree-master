@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VR projekt</string>
+    <string name="channel_name">Lokální server scény</string>
+    <string name="server_starting">Spouštím lokální server…</string>
+    <string name="server_running">Server běží na portu %1$d</string>
+    <string name="server_failed">Server se nepodařilo spustit.</string>
+    <string name="status_ready">Scéna je připravená na http://127.0.0.1:%1$d/</string>
+    <string name="status_failed">Server se nepodařilo spustit. Zkus aplikaci zavřít a spustit znovu.</string>
+    <string name="open_scene">Otevřít scénu</string>
+    <string name="no_browser">Nenašel se žádný prohlížeč, který by scénu otevřel.</string>
+    <string name="hint">V prohlížeči klepni vpravo dole na „Enter VR“. Tenhle panel nech otevřený – drží běžící server.</string>
+</resources>

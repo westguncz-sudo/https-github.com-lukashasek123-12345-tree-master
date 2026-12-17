@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'cz.vrprojekt.quest'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "cz.vrprojekt.quest"
+        minSdk 29          // Quest 2/3 jedou na Androidu 10+
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    // Webove soubory necháme v APK nekomprimovane, aby je sel server streamovat.
+    androidResources {
+        noCompress += ['html', 'js', 'css', 'json', 'glb', 'gltf', 'bin', 'hdr']
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(System.getenv('VR_KEYSTORE') ?: rootProject.file('keystore/vrprojekt.jks'))
+            storePassword System.getenv('VR_KEYSTORE_PASSWORD') ?: 'vrprojekt'
+            keyAlias System.getenv('VR_KEY_ALIAS') ?: 'vrprojekt'
+            keyPassword System.getenv('VR_KEY_PASSWORD') ?: 'vrprojekt'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Zadne knihovny navic - aplikace vystaci s tim, co je v Androidu.
+}
